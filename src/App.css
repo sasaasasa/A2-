@@ -1,0 +1,491 @@
+/* Advanced Cursed Energy Component Styles */
+
+/* Navbar Enhancements */
+.jjk-nav {
+  backdrop-filter: blur(15px) saturate(180%);
+  -webkit-backdrop-filter: blur(15px) saturate(180%);
+  background: rgba(11, 13, 18, 0.85) !important;
+  border-bottom: 1px solid rgba(124, 77, 255, 0.3);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.jjk-nav:hover {
+  background: rgba(11, 13, 18, 0.95) !important;
+  border-bottom-color: rgba(124, 77, 255, 0.6);
+}
+
+.navbar-brand {
+  position: relative;
+  font-weight: 900;
+  background: linear-gradient(45deg, #7c4dff, #00f0ff, #7c4dff);
+  background-size: 200% 200%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradient-shift 3s ease-in-out infinite;
+}
+
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+/* Cursed Shopping Cart Badge */
+.cart-badge-glow {
+  background: linear-gradient(45deg, #ff4757, #ff6b7a);
+  animation: cart-pulse 1.5s ease-in-out infinite;
+  box-shadow: 0 0 15px rgba(255, 71, 87, 0.6);
+}
+
+@keyframes cart-pulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 15px rgba(255, 71, 87, 0.6);
+  }
+  50% {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(255, 71, 87, 0.8);
+  }
+}
+
+/* Hero Section Advanced Effects */
+.hero-wrap {
+  position: relative;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-wrap::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 30% 70%, rgba(124, 77, 255, 0.3) 0%, transparent 50%),
+    radial-gradient(circle at 70% 30%, rgba(0, 240, 255, 0.2) 0%, transparent 50%),
+    linear-gradient(135deg, rgba(0,0,0,0.7), rgba(0,0,0,0.4));
+  z-index: 1;
+  animation: hero-energy-flow 8s ease-in-out infinite alternate;
+}
+
+@keyframes hero-energy-flow {
+  0% {
+    background: 
+      radial-gradient(circle at 30% 70%, rgba(124, 77, 255, 0.3) 0%, transparent 50%),
+      radial-gradient(circle at 70% 30%, rgba(0, 240, 255, 0.2) 0%, transparent 50%),
+      linear-gradient(135deg, rgba(0,0,0,0.7), rgba(0,0,0,0.4));
+  }
+  100% {
+    background: 
+      radial-gradient(circle at 70% 30%, rgba(124, 77, 255, 0.4) 0%, transparent 60%),
+      radial-gradient(circle at 30% 70%, rgba(0, 240, 255, 0.3) 0%, transparent 60%),
+      linear-gradient(135deg, rgba(0,0,0,0.6), rgba(0,0,0,0.5));
+  }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-indicators .indicator {
+  backdrop-filter: blur(5px);
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hero-indicators .indicator:hover {
+  transform: scale(1.2);
+  border-color: rgba(124, 77, 255, 0.8);
+}
+
+.hero-indicators .indicator.active {
+  background: linear-gradient(45deg, #7c4dff, #00f0ff);
+  border-color: transparent;
+  box-shadow: 0 0 20px rgba(124, 77, 255, 0.8);
+}
+
+/* Product Cards Enhanced */
+.product-card {
+  backdrop-filter: blur(10px);
+  background: linear-gradient(135deg, rgba(20, 23, 33, 0.9), rgba(30, 33, 57, 0.8));
+  border: 1px solid rgba(124, 77, 255, 0.2);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.product-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, transparent, rgba(124, 77, 255, 0.05), transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 1;
+}
+
+.product-card:hover::before {
+  opacity: 1;
+}
+
+.product-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  border-color: rgba(124, 77, 255, 0.6);
+  box-shadow: 
+    0 20px 40px rgba(0, 0, 0, 0.3),
+    0 0 30px rgba(124, 77, 255, 0.3);
+}
+
+/* Wishlist Heart Animation */
+.wishlist-btn {
+  backdrop-filter: blur(10px);
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.wishlist-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 71, 87, 0.5);
+  transform: scale(1.1);
+}
+
+.wishlist-btn .text-danger {
+  animation: heart-beat 1s ease-in-out infinite;
+}
+
+@keyframes heart-beat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+/* Cart Item Animations */
+.cart-item {
+  backdrop-filter: blur(10px);
+  background: linear-gradient(135deg, rgba(20, 23, 33, 0.95), rgba(30, 33, 57, 0.9));
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.cart-item::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(to bottom, #7c4dff, #00f0ff);
+  transform: scaleY(0);
+  transition: transform 0.3s ease;
+}
+
+.cart-item:hover::before {
+  transform: scaleY(1);
+}
+
+.cart-item:hover {
+  transform: translateX(5px);
+  border-color: rgba(124, 77, 255, 0.4);
+}
+
+/* Stats Section Enhancements */
+.stats-section {
+  position: relative;
+  background: linear-gradient(135deg, rgba(124, 77, 255, 0.05), rgba(0, 240, 255, 0.05));
+}
+
+.stats-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 50px,
+      rgba(124, 77, 255, 0.03) 51px,
+      rgba(124, 77, 255, 0.03) 52px
+    );
+  animation: grid-move 20s linear infinite;
+}
+
+@keyframes grid-move {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(52px); }
+}
+
+.stat-item {
+  position: relative;
+  z-index: 2;
+  backdrop-filter: blur(5px);
+  border-radius: 15px;
+  padding: 2rem 1rem;
+  transition: all 0.3s ease;
+}
+
+.stat-item:hover {
+  transform: translateY(-10px);
+  background: rgba(124, 77, 255, 0.1);
+}
+
+.stat-value {
+  background: linear-gradient(45deg, #7c4dff, #00f0ff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 900;
+}
+
+/* Footer Enhancements */
+.jjk-footer {
+  position: relative;
+  background: linear-gradient(135deg, #0b0d12, #1a1a2e);
+}
+
+.cursed-footer-bg {
+  background: 
+    radial-gradient(circle at 20% 50%, rgba(124, 77, 255, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 50%, rgba(0, 240, 255, 0.08) 0%, transparent 50%);
+  animation: footer-energy 15s ease-in-out infinite alternate;
+}
+
+@keyframes footer-energy {
+  0% {
+    background: 
+      radial-gradient(circle at 20% 50%, rgba(124, 77, 255, 0.1) 0%, transparent 50%),
+      radial-gradient(circle at 80% 50%, rgba(0, 240, 255, 0.08) 0%, transparent 50%);
+  }
+  100% {
+    background: 
+      radial-gradient(circle at 80% 30%, rgba(0, 240, 255, 0.12) 0%, transparent 60%),
+      radial-gradient(circle at 30% 70%, rgba(124, 77, 255, 0.08) 0%, transparent 50%);
+  }
+}
+
+/* Feature Icons Animation */
+.feature-icon {
+  filter: drop-shadow(0 0 20px rgba(124, 77, 255, 0.3));
+  transition: all 0.3s ease;
+}
+
+.feature-icon:hover {
+  transform: scale(1.2) rotate(5deg);
+  filter: drop-shadow(0 0 30px rgba(124, 77, 255, 0.6));
+}
+
+/* Enhanced Button Styles */
+.btn-info {
+  background: linear-gradient(45deg, #7c4dff, #00f0ff);
+  border: none;
+  position: relative;
+  overflow: hidden;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.btn-info::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  transition: left 0.5s ease;
+}
+
+.btn-info:hover::before {
+  left: 100%;
+}
+
+.btn-info:hover {
+  background: linear-gradient(45deg, #6a3dff, #00d4ff);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(124, 77, 255, 0.4);
+}
+
+.btn-outline-light {
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(5px);
+  transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.6);
+  transform: translateY(-2px);
+}
+
+/* Form Enhancements */
+.form-control, .form-select {
+  backdrop-filter: blur(10px);
+  background: rgba(20, 23, 33, 0.8) !important;
+  border: 1px solid rgba(124, 77, 255, 0.3);
+  color: #f0f0f0 !important;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  background: rgba(20, 23, 33, 0.9) !important;
+  border-color: #7c4dff;
+  box-shadow: 0 0 0 0.2rem rgba(124, 77, 255, 0.25);
+  color: #f0f0f0 !important;
+}
+
+.input-group-text {
+  background: rgba(20, 23, 33, 0.8);
+  border: 1px solid rgba(124, 77, 255, 0.3);
+  color: #7c4dff;
+}
+
+/* Alert Enhancements */
+.alert-info {
+  backdrop-filter: blur(10px);
+  background: rgba(124, 77, 255, 0.1);
+  border: 1px solid rgba(124, 77, 255, 0.3);
+  color: #7c4dff;
+  position: relative;
+  overflow: hidden;
+}
+
+.alert-info::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #7c4dff, #00f0ff, #7c4dff);
+  background-size: 200% 100%;
+  animation: alert-flow 3s ease-in-out infinite;
+}
+
+@keyframes alert-flow {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+/* Badge Enhancements */
+.badge {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  padding: 0.5em 0.75em;
+  border-radius: 20px;
+}
+
+.bg-danger {
+  background: linear-gradient(45deg, #ff4757, #ff6b7a) !important;
+  box-shadow: 0 0 15px rgba(255, 71, 87, 0.4);
+}
+
+.bg-warning {
+  background: linear-gradient(45deg, #ffa726, #ffcc02) !important;
+  color: #000 !important;
+}
+
+.bg-success {
+  background: linear-gradient(45deg, #00ff88, #00d4aa) !important;
+}
+
+.bg-info {
+  background: linear-gradient(45deg, #7c4dff, #00f0ff) !important;
+}
+
+/* Breadcrumb Enhancements */
+.breadcrumb-item a {
+  color: #7c4dff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.breadcrumb-item a:hover {
+  color: #00f0ff;
+  text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+}
+
+/* Modal/Offcanvas Dark Theme */
+.offcanvas.show {
+  backdrop-filter: blur(15px);
+  background: rgba(20, 23, 33, 0.95) !important;
+}
+
+.offcanvas-header {
+  border-bottom: 1px solid rgba(124, 77, 255, 0.3);
+}
+
+/* Hover Effects for Links */
+.nav-link {
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.nav-link::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #7c4dff, #00f0ff);
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.nav-link:hover::before {
+  width: 100%;
+}
+
+.nav-link:hover {
+  color: #00f0ff !important;
+  text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+}
+
+/* Loading States */
+.loading-shimmer {
+  background: linear-gradient(90deg, transparent, rgba(124, 77, 255, 0.1), transparent);
+  background-size: 200% 100%;
+  animation: shimmer 2s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* Mobile Optimizations */
+@media (max-width: 768px) {
+  .product-card:hover {
+    transform: translateY(-4px) scale(1.01);
+  }
+  
+  .hero-wrap {
+    background-attachment: scroll;
+  }
+  
+  .stat-item:hover {
+    transform: translateY(-5px);
+  }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
